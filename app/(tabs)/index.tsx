@@ -40,7 +40,7 @@ export default function HomeScreen() {
   return (
     <View style={styles.container}>
       <Animated.View style={[styles.card, { transform: [{ scale: scaleAnim }] }]}>
-        <MaterialCommunityIcons name="heart-pulse" size={70} color="#fff" />
+        <MaterialCommunityIcons name="heart-pulse" size={70} color="#b52a2a" />
 
         <Text style={styles.title}>Calculadora IMC</Text>
         <Text style={styles.subtitle}>Vamos cuidar da sua saúde 💙</Text>
@@ -56,7 +56,7 @@ export default function HomeScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#6C5CE7',
+    backgroundColor: '#c75ce7',
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -71,18 +71,18 @@ const styles = StyleSheet.create({
   title: {
     fontSize: 26,
     fontWeight: 'bold',
-    color: '#fff',
+    color: '#a9b108',
     marginTop: 15,
   },
   subtitle: {
     fontSize: 16,
-    color: '#f5f6fa',
+    color: '#5969a9',
     marginVertical: 10,
     textAlign: 'center',
   },
   button: {
     marginTop: 20,
-    backgroundColor: '#fff',
+    backgroundColor: '#00ff8c',
     paddingVertical: 12,
     paddingHorizontal: 35,
     borderRadius: 20,
